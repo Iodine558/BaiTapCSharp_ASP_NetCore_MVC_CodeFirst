@@ -1,5 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using CodeFirstDemo.Models;
+
+namespace CodeFirstDemo.Data;
+
 public class AppDbContext : DbContext
 {
     public AppDbContext(DbContextOptions<AppDbContext> options)

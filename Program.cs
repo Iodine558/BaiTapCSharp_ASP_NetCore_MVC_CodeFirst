@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using CodeFirstDemo.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
